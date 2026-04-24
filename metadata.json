@@ -1,0 +1,5 @@
+{
+  "name": "NetHunter Web UI: Live Ethical Hacking Suite",
+  "description": "A professional-grade, live web interface for the Kali NetHunter toolkit, featuring real-time network discovery, automated vulnerability assessment, and interactive command execution.",
+  "requestFramePermissions": []
+}
